@@ -2,9 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Ayush Kumar Mishra, Product Manager at GrayQuest. I write the specs, then build the AI tools too." />
 
-<a href="https://www.ayushmishra.info/"><img src="https://img.shields.io/badge/Website-ayushmishra.info-00A36F?style=for-the-badge" alt="Visit my website" /></a>
-<a href="https://www.linkedin.com/in/ayush-mishra-318224270"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="mailto:mishra.ayush.112@gmail.com"><img src="https://img.shields.io/badge/Gmail-Drop%20a%20mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+<a href="https://www.ayushmishra.info/"><img src="assets/button-website.svg" alt="Website" /></a><a href="https://www.linkedin.com/in/ayushmishra112"><img src="assets/button-linkedin.svg" alt="LinkedIn" /></a><a href="mailto:mishra.ayush.112@gmail.com"><img src="assets/button-email.svg" alt="Email" /></a>
 
 </div>
 
@@ -65,6 +63,6 @@ worst_skill: "Not blundering after finding tactics"
 
 *Me after someone says "Ye toh ek din ka kaam hai"*
 
-**Got a messy workflow, an AI idea or a chess challenge? [Say hi](https://www.linkedin.com/in/ayush-mishra-318224270).**
+**Got a messy workflow, an AI idea or a chess challenge? [Say hi](https://www.linkedin.com/in/ayushmishra112).**
 
 </div>
