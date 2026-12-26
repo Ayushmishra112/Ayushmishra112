@@ -20,8 +20,6 @@ into this:
 
 > "Here's why it touches 11 APIs, 4 teams and 3 approval layers, and here's the version we should ship."
 
-**Open to APM and Product roles**, especially in FinTech or AI.
-
 ## Featured builds
 
 | Project | What it does | Built with |
