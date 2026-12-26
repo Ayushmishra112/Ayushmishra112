@@ -41,7 +41,7 @@ I use Mixpanel, Tableau, SQL, Jira and Figma for most of it.
 
 ## Other projects
 
-- **[RBI Compliance Assistant](https://github.com/Ayushmishra112/RBI-Compliance-Risk-Analysis-RAG-Model)** compares RBI circulars from different years and gives the old rule, the new one and what a product team should do about it.
+- **[RBI Compliance Assistant](https://github.com/Ayushmishra112/RBI-Compliance-Assistant)** compares RBI circulars from different years and gives the old rule, the new one and what a product team should do about it.
 - **[AI Startup Launch Agency](https://github.com/Ayushmishra112/Startup-launch-agency)** puts a startup idea through a team of AI agents that challenge each other's work, then gives you a recommendation.
 - **[RootPilot](https://github.com/Ayushmishra112/Root-pilot)** investigates simulated outages, suggests a cause and drafts the postmortem.
 - **[FinTech Onboarding Wizard](https://github.com/Ayushmishra112/Fintech-onboarding-pipeline)** is a prototype that takes a parent from personal details and OTP to a credit limit.
