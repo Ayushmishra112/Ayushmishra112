@@ -16,7 +16,7 @@ into this:
 
 > "Here's why it touches 11 APIs, 4 teams and 3 approval layers, and here's the version we should ship."
 
-## Main project: Sentinel
+## Sentinel
 
 <a href="https://sentinel-osint-monitoring-platform.vercel.app"><img src="assets/sentinel.jpg" width="100%" alt="Sentinel's global view: a 3D globe with hotspots, an overall attention score on the left and a ranked list of regions on the right" /></a>
 
