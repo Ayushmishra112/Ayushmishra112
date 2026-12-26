@@ -16,6 +16,21 @@ into this:
 
 > "Here's why it touches 11 APIs, 4 teams and 3 approval layers, and here's the version we should ship."
 
+## Main project: Sentinel
+
+<a href="https://sentinel-osint-monitoring-platform.vercel.app"><img src="assets/sentinel.jpg" width="100%" alt="Sentinel's global view: a 3D globe with hotspots, an overall attention score on the left and a ranked list of regions on the right" /></a>
+
+Sentinel is a prototype dashboard for spotting where in the world something unusual is happening. It brings satellite, aircraft, naval, news and communications signals together into one attention score per region.
+
+- **Global view:** pick a hotspot on the globe to see its score, what is driving it and a timeline of events.
+- **Signal network:** explore how 1,500 signals across 12 areas connect, in 2D or 3D.
+- **Trends:** compare unusual activity over 24 hours, 7 days or 30 days.
+- **AI summaries:** Gemini can explain each hotspot and why the confidence is high or low.
+
+All the data is made up for the demo. Built with React, FastAPI and Gemini.
+
+**[Try the live demo](https://sentinel-osint-monitoring-platform.vercel.app)** or [see the code](https://github.com/Ayushmishra112/Sentinel-OSINT-Monitoring-Platform).
+
 ## At work
 
 - **Loan journeys:** I find where people get stuck and redesign those steps.
@@ -24,30 +39,10 @@ into this:
 
 I use Mixpanel, Tableau, SQL, Jira and Figma for most of it.
 
-## Things I've built
+## Other projects
 
-### [RBI Compliance RAG](https://github.com/Ayushmishra112/RBI-Compliance-Risk-Analysis-RAG-Model)
-
-Ask how an RBI rule has changed and it compares circulars from different years. The answer gives the old rule, the new one and what a product team should do about it, with citations.
-
-Built with Python, LlamaIndex, ChromaDB, Groq and Streamlit
-
-### [AI Startup Launch Agency](https://github.com/Ayushmishra112/Startup-launch-agency)
-
-Give it a startup idea and a team of AI agents analyses it, challenges each other's work and hands you a recommendation.
-
-<a href="https://github.com/Ayushmishra112/Startup-launch-agency"><img src="https://raw.githubusercontent.com/Ayushmishra112/Startup-launch-agency/main/docs/screenshot.png" width="100%" alt="AI Startup Launch Agency: the agent team on the left, their discussion in the middle and the finished report on the right" /></a>
-
-Built with FastAPI, Next.js, TypeScript and SQLite
-
-### [Sentinel](https://github.com/Ayushmishra112/Sentinel-OSINT-Monitoring-Platform)
-
-A prototype intelligence dashboard with a 3D globe and a network of 1,500 signals. All the data is made up. [Try the live demo](https://sentinel-osint-monitoring-platform.vercel.app).
-
-Built with React, FastAPI and Gemini
-
-### More projects
-
+- **[RBI Compliance Assistant](https://github.com/Ayushmishra112/RBI-Compliance-Risk-Analysis-RAG-Model)** compares RBI circulars from different years and gives the old rule, the new one and what a product team should do about it.
+- **[AI Startup Launch Agency](https://github.com/Ayushmishra112/Startup-launch-agency)** puts a startup idea through a team of AI agents that challenge each other's work, then gives you a recommendation.
 - **[RootPilot](https://github.com/Ayushmishra112/Root-pilot)** investigates simulated outages, suggests a cause and drafts the postmortem.
 - **[FinTech Onboarding Wizard](https://github.com/Ayushmishra112/Fintech-onboarding-pipeline)** is a prototype that takes a parent from personal details and OTP to a credit limit.
 - **[Wayfarer](https://github.com/Ayushmishra112/Wayfarer)** plans a trip with AI, then reworks it when a simulated rainstorm hits.
