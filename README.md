@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Ayush Kumar Mishra, Product Manager at GrayQuest. I write the specs, then build the AI tools too." />
+<img src="assets/banner.svg" width="100%" alt="I write the specs, then build the AI tools too." />
 
 <a href="https://www.ayushmishra.info/"><img src="assets/button-website.svg" alt="Website" /></a><a href="https://www.linkedin.com/in/ayushmishra112"><img src="assets/button-linkedin.svg" alt="LinkedIn" /></a><a href="mailto:mishra.ayush.112@gmail.com"><img src="assets/button-email.svg" alt="Email" /></a>
 
