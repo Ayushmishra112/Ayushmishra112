@@ -1,14 +1,9 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300" alt="Typing furiously at a keyboard" />
+<img src="assets/banner.svg" width="100%" alt="Ayush Kumar Mishra, Product Analyst in FinTech. I write the specs, then build the AI tools too." />
 
-# Ayush Kumar Mishra
-
-**Product Analyst in FinTech. I write the specs, then build the AI tools too.**
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B87A&center=true&vCenter=true&width=620&lines=Turning+business+chaos+into+product+logic;Training+AI+to+be+less+confidently+wrong;Reading+RBI+circulars+so+you+don't+have+to" alt="Turning business chaos into product logic. Training AI to be less confidently wrong. Reading RBI circulars so you don't have to." />
-
-<a href="https://linkedin.com/in/Ayushmishra112"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+<a href="https://www.ayushmishra.info/"><img src="https://img.shields.io/badge/Website-ayushmishra.info-00A36F?style=for-the-badge" alt="Visit my website" /></a>
+<a href="https://www.linkedin.com/in/ayush-mishra-318224270"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge" alt="Connect on LinkedIn" /></a>
 <a href="mailto:mishra.ayush.112@gmail.com"><img src="https://img.shields.io/badge/Gmail-Drop%20a%20mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
 </div>
@@ -72,6 +67,6 @@ worst_skill: "Not blundering after finding tactics"
 
 *Me after someone says "Ye toh ek din ka kaam hai"*
 
-**Got a messy workflow, an AI idea or a chess challenge? [Say hi](https://linkedin.com/in/Ayushmishra112).**
+**Got a messy workflow, an AI idea or a chess challenge? [Say hi](https://www.linkedin.com/in/ayush-mishra-318224270).**
 
 </div>
