@@ -6,9 +6,7 @@
 
 </div>
 
-## Hey, I'm Ayush 👋
-
-I work where **FinTech, product thinking and AI** overlap. By day, I untangle loan workflows and find the friction hiding inside them. By night, I build RAG pipelines and multi-agent systems that try hard not to embarrass me.
+I'm a product manager at GrayQuest, where I work on loan journeys: mapping where they break, redesigning them, and writing the specs that engineering builds from. After work I build AI tools that try hard not to embarrass me.
 
 Most of my job is turning this:
 
@@ -18,51 +16,53 @@ into this:
 
 > "Here's why it touches 11 APIs, 4 teams and 3 approval layers, and here's the version we should ship."
 
-## Featured builds
+## At work
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| 🏦 **[RBI Compliance RAG](https://github.com/Ayushmishra112/RBI-Compliance-Risk-Analysis-RAG-Model)** | Compares RBI circulars across years and returns the old rule, the new mandate and the product action items, with citations | Python, LlamaIndex, ChromaDB, Groq, Streamlit |
-| 🚀 **[AI Startup Launch Agency](https://github.com/Ayushmishra112/Startup-launch-agency)** | Takes a startup idea through a team of AI agents that research, disagree and revise, then delivers a CEO recommendation | FastAPI, Next.js, TypeScript, SQLite |
-| 🛠️ **[RootPilot](https://github.com/Ayushmishra112/Root-pilot)** | Investigates simulated production incidents with AI agents, suggests a root cause and drafts the postmortem | Next.js, Express, Socket.IO, Gemini / OpenAI |
-| 🛰️ **[Sentinel](https://github.com/Ayushmishra112/Sentinel-OSINT-Monitoring-Platform)** | Prototypes an intelligence dashboard that maps unusual activity on a 3D globe and signal network, using sample data. [Live demo](https://sentinel-osint-monitoring-platform.vercel.app) | React, FastAPI, Gemini, Tailwind CSS |
-| 💳 **[FinTech Onboarding Wizard](https://github.com/Ayushmishra112/Fintech-onboarding-pipeline)** | Prototypes a parent's onboarding journey, from personal details and OTP to a credit limit | Next.js, Tailwind CSS, Framer Motion |
-| 🌍 **[Wayfarer](https://github.com/Ayushmishra112/Wayfarer)** | Plans a trip, then replans it when the weather or crowds change, and explains why | React, Gemini, Firebase |
-| 🍲 **[Food Waste Matchmaker](https://github.com/Ayushmishra112/Food-Waste-Matchmaker)** | Identifies surplus food from a photo and ranks the best NGO match by distance, capacity and need | React, Node.js, Llama 4 on Groq |
+- **Loan journeys:** I find where people get stuck and redesign those steps.
+- **Verification:** I define the CKYC, GST and banking checks that cut manual approvals.
+- **Specs:** I write BRDs, PRDs and FRDs, including the edge cases nobody wants to talk about.
 
-## What I do at work
+I use Mixpanel, Tableau, SQL, Jira and Figma for most of it.
 
-- **Fix workflows:** map broken loan journeys and redesign them into ones people can use
-- **Automate checks:** define CKYC, GST and banking validations that reduce manual approvals
-- **Write the specs:** BRDs, PRDs and FRDs, including the edge cases nobody wants to talk about
-- **Translate:** business ↔ engineering, without causing a civil war
+## Things I've built
 
-## Toolbox
+### [RBI Compliance RAG](https://github.com/Ayushmishra112/RBI-Compliance-Risk-Analysis-RAG-Model)
 
-**Product & analytics:** Mixpanel · Tableau · SQL · Jira · Figma
+Ask how an RBI rule has changed and it compares circulars from different years. The answer gives the old rule, the new one and what a product team should do about it, with citations.
 
-**AI:** RAG · LlamaIndex · LangChain · ChromaDB · Groq · Gemini · OpenAI · prompt engineering
+Built with Python, LlamaIndex, ChromaDB, Groq and Streamlit
 
-**Building:** Python · Pandas · FastAPI · TypeScript · React · Next.js · Node.js · MongoDB
+### [AI Startup Launch Agency](https://github.com/Ayushmishra112/Startup-launch-agency)
 
-## Off the clock: chess ♟️
+Give it a startup idea and a team of AI agents analyses it, challenges each other's work and hands you a recommendation.
 
-```yaml
-rating: "1540+ on Chess.com, chasing 1600 without emotional damage"
-white: "London System"
-black: "Sicilian Defense"
-best_skill: "Finding tactics"
-worst_skill: "Not blundering after finding tactics"
-```
+<a href="https://github.com/Ayushmishra112/Startup-launch-agency"><img src="https://raw.githubusercontent.com/Ayushmishra112/Startup-launch-agency/main/docs/screenshot.png" width="100%" alt="AI Startup Launch Agency: the agent team on the left, their discussion in the middle and the finished report on the right" /></a>
+
+Built with FastAPI, Next.js, TypeScript and SQLite
+
+### [Sentinel](https://github.com/Ayushmishra112/Sentinel-OSINT-Monitoring-Platform)
+
+A prototype intelligence dashboard with a 3D globe and a network of 1,500 signals. All the data is made up. [Try the live demo](https://sentinel-osint-monitoring-platform.vercel.app).
+
+Built with React, FastAPI and Gemini
+
+### More projects
+
+- **[RootPilot](https://github.com/Ayushmishra112/Root-pilot)** investigates simulated outages, suggests a cause and drafts the postmortem.
+- **[FinTech Onboarding Wizard](https://github.com/Ayushmishra112/Fintech-onboarding-pipeline)** is a prototype that takes a parent from personal details and OTP to a credit limit.
+- **[Wayfarer](https://github.com/Ayushmishra112/Wayfarer)** plans a trip with AI, then reworks it when a simulated rainstorm hits.
+- **[Food Waste Matchmaker](https://github.com/Ayushmishra112/Food-Waste-Matchmaker)** identifies surplus food from a photo and suggests which NGO should get it.
+
+## Chess
+
+I'm rated 1540+ on Chess.com and chasing 1600. I play the London System with White, which is the position in the banner, and the Sicilian with Black. I'm good at finding tactics and equally good at blundering straight after.
 
 <div align="center">
 
-<br>
+<img src="https://media.tenor.com/kHcmsxlKHEAAAAAC/shahrukh-khan-srk.gif" width="260" alt="A man raising one eyebrow in disbelief" />
 
-<img src="https://media.tenor.com/kHcmsxlKHEAAAAAC/shahrukh-khan-srk.gif" width="260" alt="Shah Rukh Khan reaction GIF" />
+*Me when someone says "Ye toh ek din ka kaam hai" (it's just a day's work)*
 
-*Me after someone says "Ye toh ek din ka kaam hai"*
-
-**Got a messy workflow, an AI idea or a chess challenge? [Say hi](https://www.linkedin.com/in/ayushmishra112).**
+Got a messy workflow, an AI idea or a chess challenge? [Message me on LinkedIn](https://www.linkedin.com/in/ayushmishra112).
 
 </div>
